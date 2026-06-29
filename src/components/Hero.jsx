@@ -15,7 +15,7 @@ const Hero = () => {
         transition={{ duration: 1 }}
         className=" space-y-6"
       >
-        <span className=" px-4 py-1.5 rounded-full bg-blue-500/10 text-brand-blue text-xs font-black uppercase tracking-wider">
+        <span className="inline-block px-4 py-1.5 rounded-full bg-blue-500/10 text-brand-blue text-xs font-black uppercase tracking-wider">
           Premium Mobile Store in Mandalay 🎉
         </span>
         <h1 className=" text-4xl sm:text-6xl font-black tracking-tight text-text-body">
